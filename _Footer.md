@@ -1,3 +1,3 @@
 
 ***
-© 2017 [Deflix Enterprises](http://www.deflix.org)
+© 2017 [Deflix Enterprises](http://www.deflix.org), [Allan N. Jeremy](http://www.allanjeremy.com) & [Mwaura Muchiri](http://www.mwauramuchiri.co.ke/)
